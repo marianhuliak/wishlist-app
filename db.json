@@ -1,0 +1,68 @@
+{
+  "wishes": [
+    {
+      "id": "1",
+      "title": "MacBook Pro 16",
+      "description": "The most powerful MacBook Pro ever. With the blazing-fast M3 Max chip — the most powerful chip ever built for a Mac — the 16-inch MacBook Pro brings exceptional performance to even the most demanding workflows.",
+      "price": 2499,
+      "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800",
+      "createdAt": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Sony WH-1000XM5 Headphones",
+      "description": "Industry-leading noise cancellation with Auto NC Optimizer. Crystal clear hands-free calling with 4 beamforming microphones. Up to 30 hours of battery life.",
+      "price": 349,
+      "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800",
+      "createdAt": "2024-01-20T14:45:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "iPad Pro 12.9",
+      "description": "Supercharged by the Apple M2 chip. The ultimate iPad experience with Liquid Retina XDR display, ProMotion, Face ID, Thunderbolt, and 5G.",
+      "price": 1099,
+      "imageUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800",
+      "createdAt": "2024-02-01T09:15:00.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Nintendo Switch OLED",
+      "description": "Featuring a vibrant 7-inch OLED screen, a wide adjustable stand, enhanced audio, and 64 GB of internal storage. Play at home on your TV or on-the-go.",
+      "price": 349,
+      "imageUrl": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=800",
+      "createdAt": "2024-02-10T16:20:00.000Z"
+    },
+    {
+      "id": "5",
+      "title": "Canon EOS R6 Mark II",
+      "description": "Full-frame mirrorless camera with 24.2MP sensor, up to 40fps continuous shooting, 4K 60p video, and incredible low-light performance.",
+      "price": 2499,
+      "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800",
+      "createdAt": "2024-02-15T11:00:00.000Z"
+    },
+    {
+      "id": "6",
+      "title": "Herman Miller Aeron Chair",
+      "description": "The iconic ergonomic office chair. Features PostureFit SL for superior back support, 8Z Pellicle suspension, and fully adjustable arms.",
+      "price": 1395,
+      "imageUrl": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=800",
+      "createdAt": "2024-02-20T13:30:00.000Z"
+    },
+    {
+      "id": "7",
+      "title": "DJI Mini 4 Pro Drone",
+      "description": "Ultra-lightweight drone under 249g with 4K/60fps video, 48MP photos, omnidirectional obstacle sensing, and up to 34 minutes of flight time.",
+      "price": 759,
+      "imageUrl": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800",
+      "createdAt": "2024-03-01T08:45:00.000Z"
+    },
+    {
+      "id": "8",
+      "title": "Kindle Paperwhite Signature",
+      "description": "The ultimate Kindle with 32GB storage, wireless charging, auto-adjusting front light, and 6.8\" display. Read for weeks on a single charge.",
+      "price": 18,
+      "imageUrl": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800",
+      "createdAt": "2024-03-05T15:00:00.000Z"
+    }
+  ]
+}
